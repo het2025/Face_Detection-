@@ -1,0 +1,27 @@
+# User Data & Privacy (CRITICAL)
+data/known_faces/
+*.jpg
+*.jpeg
+*.png
+
+# Python system files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+venv/
+.venv/
+env/
+
+# Large AI Models/Caches (DeepFace/TensorFlow)
+*.h5
+*.pkl
+.deepface/
+
+# Tooling/Temp
+graphify-out/
+debug_mp.py
+.gemini/
+.idea/
+.vscode/
